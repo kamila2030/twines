@@ -1,0 +1,1209 @@
+:: StoryTitle
+Praktika
+
+
+:: StoryData
+{
+  "ifid": "6D0FD9DB-8722-4F04-8A7F-731AC0C5B22E",
+  "format": "Harlowe",
+  "format-version": "3.3.9",
+  "start": "Главная",
+  "tag-colors": {
+    "Главная": "red"
+  },
+  "zoom": 1
+}
+
+
+:: Главная [Главная] {"position":"700,275","size":"100,100"}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌸 Отчёт о практике - Камила</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <!-- Декоративные элементы -->
+    <div class="decoration">
+        <div class="flower flower-1">🌸</div>
+        <div class="flower flower-2">💮</div>
+        <div class="flower flower-3">🏵️</div>
+        <div class="heart heart-1">💖</div>
+        <div class="heart heart-2">💕</div>
+        <div class="sparkle sparkle-1">✨</div>
+        <div class="sparkle sparkle-2">✨</div>
+    </div>
+
+    <div class="container">
+        <!-- Шапка с лепестками -->
+        <div class="header">
+            <div class="petals">
+                <span class="petal">🌸</span>
+                <span class="petal">🌸</span>
+                <span class="petal">🌸</span>
+            </div>
+            
+            <div class="avatar-container">
+                <div class="avatar-frame">
+                    <img src="https://github.com/kamila2030/Twinee/blob/main/kandinsky-download-1761045311484%20(1).png?raw=true" 
+                         class="avatar" alt="Камила - практикант">
+                    <div class="avatar-decoration">
+                        <div class="ribbon"></div>
+                        <div class="sparkle">✨</div>
+                    </div>
+                </div>
+            </div>
+            
+            <h1 class="title-gradient">Привет, я <span class="name-highlight">Камила</span>! <i class="fas fa-heart"></i></h1>
+            <div class="subtitle">Отчёт о практике • 02.12.2025-22.12.2025 • Документация</div>
+            
+            <div class="header-tags">
+                <span class="tag pink-tag"><i class="fas fa-graduation-cap"></i> Практикант</span>
+                <span class="tag coral-tag"><i class="fas fa-file-alt"></i> Документация</span>
+                <span class="tag blush-tag"><i class="fas fa-star"></i> Первый опыт</span>
+            </div>
+        </div>
+        
+        <!-- Введение -->
+        <div class="intro-card">
+            <div class="intro-icon">
+                <i class="fas fa-sparkles"></i>
+            </div>
+            <div class="intro-content">
+                <h3><i class="fas fa-magic"></i> Моя практика</h3>
+                <p>Я проходила практику как <strong class="highlight">помощник по документации</strong> в течение 20 дней. Я впервые попробовала себя в данной отрасти и мне понравилось! 💖</p>
+            </div>
+        </div>
+        
+        <!-- Быстрая информация -->
+        <div class="quick-info-grid">
+            <div class="info-card">
+                <div class="info-icon location">
+                    <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div class="info-content">
+                    <h4>Место</h4>
+                    <p>Судебный участок № 121
+140090, Московская область, г. Дзержинский, ул. Дзержинская, д. 15 (1 этаж).
+</p>
+                </div>
+            </div>
+            
+            <div class="info-card">
+                <div class="info-icon calendar">
+                    <i class="fas fa-calendar-alt"></i>
+                </div>
+                <div class="info-content">
+                    <h4>Срок</h4>
+                    <p>4 недели (20 дней)</p>
+                </div>
+            </div>
+            
+            <div class="info-card">
+                <div class="info-icon target">
+                    <i class="fas fa-bullseye"></i>
+                </div>
+                <div class="info-content">
+                    <h4>Цель</h4>
+                    <p>Применить знания на практике</p>
+                </div>
+            </div>
+            
+            <div class="info-card">
+                <div class="info-icon heart">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <div class="info-content">
+                    <h4>Настроение</h4>
+                    <p>Воодушевлена! ✨</p>
+                </div>
+            </div>
+        </div>
+        
+      
+        
+        <!-- Задачи -->
+        <div class="tasks-section">
+            <h2 class="section-title"><i class="fas fa-tasks"></i> Мои задачи</h2>
+            <p class="section-subtitle">Мне поручили основные задачи, которые помогли понять реальную работу с документами:</p>
+            
+            <div class="task-cards">
+                <div class="task-card task-card-1">
+                    <div class="task-header">
+                        <div class="task-icon">
+                            <i class="fas fa-laptop"></i>
+                        </div>
+                        <div class="task-badge">Основная</div>
+                    </div>
+                    <h3 class="task-title">Уничтожение архивных документов</h3>
+                    <p class="task-description">Для очистки архива</p>
+                    
+                    <div class="task-details">
+                        <div class="detail">
+                            <span class="detail-icon"><i class="fas fa-chart-line"></i></span>
+                            <div>
+                                <div class="detail-label">Объём</div>
+                                <div class="detail-value">10 000+ листов</div>
+                            </div>
+                        </div>
+                        
+                        <div class="detail">
+                            <span class="detail-icon"><i class="fas fa-tools"></i></span>
+                            <div>
+                                <div class="detail-label">Инструменты</div>
+                                <div class="detail-value">Карандаш</div>
+                                <div class="detail-value">Ручка</div>
+                                <div class="detail-value">Бумага</div>
+                                <div class="detail-value">Ножик</div>
+                            </div>
+                        </div>
+                        
+                        <div class="detail">
+                            <span class="detail-icon"><i class="fas fa-clock"></i></span>
+                            <div>
+                                <div class="detail-label">Срок</div>
+                                <div class="detail-value">20 дней</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="task-card task-card-2">
+                    <div class="task-header">
+                        <div class="task-icon">
+                            <i class="fas fa-archive"></i>
+                        </div>
+                        <div class="task-badge">Архивная</div>
+                    </div>
+                    <h3 class="task-title">Работа с документами для архивации</h3>
+                    <p class="task-description">Подсчитывала страницы архивных документов с учётом томов. И собирала их в паку.</p>
+                    
+                    <div class="task-details">
+                        <div class="detail">
+                            <span class="detail-icon"><i class="fas fa-boxes"></i></span>
+                            <div>
+                                <div class="detail-label">Объём</div>
+                                <div class="detail-value">50+ папок</div>
+                            </div>
+                        </div>
+                        
+                        <div class="detail">
+                            <span class="detail-icon"><i class="fas fa-file-alt"></i></span>
+                            <div>
+                                <div class="detail-label">Страниц</div>
+                                <div class="detail-value">25</div>
+                            </div>
+                        </div>
+                        
+                        <div class="detail">
+                            <span class="detail-icon"><i class="fas fa-eye"></i></span>
+                            <div>
+                                <div class="detail-label">Особенность</div>
+                                <div class="detail-value">Внимание к деталям</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Чему научилась -->
+        <div class="learned-section">
+            <div class="learned-header">
+                <i class="fas fa-graduation-cap"></i>
+                <h2>Чему я научилась</h2>
+            </div>
+            
+            <div class="learned-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-user-secret"></i>
+                    </div>
+                    <h4>Конфиденциальность</h4>
+                    <p>Работать с конфиденциальными данными</p>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-sitemap"></i>
+                    </div>
+                    <h4>Терпеливостья</h4>
+                    <p>Трпение нужно для хорошей работы</p>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-file-contract"></i>
+                    </div>
+                    <h4>Стандарты</h4>
+                    <p>Соблюдать стандарты документооборота</p>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h4>Внимательность</h4>
+                    <p>Быть внимательной к деталям</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Инсайт -->
+        <div class="insight-card">
+            <div class="insight-icon">
+                <i class="fas fa-lightbulb"></i>
+            </div>
+            <div class="insight-content">
+                <h3>Важное открытие! 💡</h3>
+                <p>На практике я поняла, как теория из колледжа применяется в реальной работе! Теперь я точно знаю — это моя профессия! ✨</p>
+            </div>
+        </div>
+        
+        <!-- Результаты -->
+        <div class="results-section">
+            <h2 class="section-title"><i class="fas fa-trophy"></i> Мои результаты</h2>
+            
+            <div class="results-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-icon success">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h4>Реальный опыт работы</h4>
+                        <p>Получила практический опыт по специальности</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-icon success">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h4>Работа с данными</h4>
+                        <p>Научилась работать с важными данными</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-icon success">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h4>Внимание к деталям</h4>
+                        <p>Поняла важность точности в документации</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-icon success">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h4>Принципы архивной работы</h4>
+                        <p>Освоила работу с архивами и документами</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="quote-card">
+    <div class="quote-decoration">
+        <i class="fas fa-quote-left"></i>
+    </div>
+    <div class="quote-content">
+        <p class="quote-text" style="color: #000000 !important; font-weight: 500;">
+            "Практика помогла мне понять, что я умею подсраиваться под требования на работе и в дальнейшем мне это поможет!"
+        </p>
+        <div class="quote-author">
+            <div class="author-avatar">
+                <i class="fas fa-user-circle"></i>
+            </div>
+            <div class="author-info">
+                <div class="author-name" style="color: #000000 !important;">Усубалиева Камила</div>
+                <div class="author-title" style="color: #666666 !important;">Практикантка</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+       
+            
+            <div class="footer-decoration">
+                <span class="footer-flower">🌸</span>
+                <span class="footer-flower">💮</span>
+                <span class="footer-flower">🏵️</span>
+            </div>
+            [[Фотки с практики]]
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+:: Фотки с практики {"position":"700,400","size":"100,100"}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея фото</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* ВСЕ СТИЛИ ВНУТРИ ТЕГА <style> */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f9f9f9;
+            padding: 20px;
+        }
+
+        .gallery-section {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 28px;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .section-subtitle {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .gallery-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .gallery-item {
+            width: 300px; /* ФИКСИРОВАННАЯ ШИРИНА */
+        }
+
+        .photo-frame {
+            position: relative;
+            width: 300px;
+            height: 200px; /* ФИКСИРОВАННАЯ ВЫСОТА */
+            overflow: hidden;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+            background: #e0e0e0;
+        }
+
+        .gallery-photo {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* ОБРЕЗАЕТ КАРТИНКУ БЕЗ ИСКАЖЕНИЙ */
+            display: block;
+        }
+
+        .photo-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+            opacity: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            transition: opacity 0.3s;
+            color: white;
+            border-radius: 12px;
+        }
+
+        .photo-frame:hover .photo-overlay {
+            opacity: 1;
+        }
+
+        .photo-icon {
+            font-size: 28px;
+            margin-bottom: 6px;
+        }
+
+        .photo-title {
+            font-size: 17px;
+            font-weight: bold;
+        }
+
+        .photo-caption {
+            margin-top: 10px;
+            font-size: 14px;
+            color: #555;
+            background: #f0f0f0;
+            padding: 5px 14px;
+            border-radius: 20px;
+            display: inline-block;
+        }
+
+        .photo-caption i {
+            margin-right: 5px;
+            color: #6c63ff;
+        }
+
+        /* ДЛЯ ТЕЛЕФОНОВ */
+        @media (max-width: 650px) {
+            .gallery-item,
+            .photo-frame {
+                width: 100%;
+                max-width: 350px;
+                height: auto;
+            }
+
+            .photo-frame {
+                height: auto;
+                aspect-ratio: 3/2;
+            }
+
+            .gallery-photo {
+                height: auto;
+                aspect-ratio: 3/2;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ГАЛЕРЕЯ -->
+<div class="gallery-section">
+    <h2 class="section-title"><i class="fas fa-images"></i> Фото с практики</h2>
+    <p class="section-subtitle">Запечатлела самые важные моменты моей практики! 📸✨</p>
+    
+    <div class="gallery-grid">
+        <!-- Фото 1 -->
+        <div class="gallery-item">
+            <div class="photo-frame">
+                <img src="https://github.com/kamila2030/twines/blob/main/list.jpg?raw=true" 
+                     alt="Работа с документами" class="gallery-photo">
+                <div class="photo-overlay">
+                    <div class="photo-icon"><i class="fas fa-search-plus"></i></div>
+                    <div class="photo-title">Работа с документами</div>
+                </div>
+            </div>
+            <div class="photo-caption">
+                <i class="fas fa-file-alt"></i> Систематизация документов
+            </div>
+        </div>
+        
+        <!-- Фото 2 -->
+        <div class="gallery-item">
+            <div class="photo-frame">
+                <img src="https://github.com/kamila2030/twines/blob/main/mir.jpg?raw=true" 
+                     alt="Рабочее место" class="gallery-photo">
+                <div class="photo-overlay">
+                    <div class="photo-icon"><i class="fas fa-search-plus"></i></div>
+                    <div class="photo-title">Моё рабочее место</div>
+                </div>
+            </div>
+            <div class="photo-caption">
+                <i class="fas fa-desktop"></i> Организованное пространство
+            </div>
+        </div>
+        
+        <!-- Фото 3 -->
+        <div class="gallery-item">
+            <div class="photo-frame">
+                <img src="https://github.com/kamila2030/twines/blob/main/sud.jpg?raw=true" 
+                     alt="Архивная работа" class="gallery-photo">
+                <div class="photo-overlay">
+                    <div class="photo-icon"><i class="fas fa-search-plus"></i></div>
+                    <div class="photo-title">Архивная работа</div>
+                </div>
+            </div>
+            <div class="photo-caption">
+                <i class="fas fa-archive"></i> Работа с архивами
+            </div>
+        </div>
+    </div>
+    [[Главная]] 
+</div>
+
+</body>
+</html>
+
+
+:: StoryStylesheet [stylesheet]
+/* Основные стили */
+:root {
+    /* Основные розовые цвета */
+    --pink-primary: #ff6b9d;
+    --pink-secondary: #ff9ac6;
+    --pink-light: #ffcce0;
+    --pink-dark: #ff4d87;
+    --pink-soft: #ffeff5;
+    
+    /* Дополнительные цвета */
+    --coral: #ff8a8a;
+    --blush: #ffb6c1;
+    --rose: #ff6b9d;
+    --lavender: #d4a5e8;
+    --peach: #ffccb3;
+    
+    /* Градиенты */
+    --gradient-pink: linear-gradient(135deg, #ff6b9d, #ff9ac6);
+    --gradient-coral: linear-gradient(135deg, #ff8a8a, #ffb6c1);
+    --gradient-lavender: linear-gradient(135deg, #d4a5e8, #ff9ac6);
+    --gradient-soft: linear-gradient(135deg, #ffeff5, #ffffff);
+    
+    /* Тени */
+    --shadow-soft: 0 8px 25px rgba(255, 107, 157, 0.15);
+    --shadow-medium: 0 12px 35px rgba(255, 107, 157, 0.2);
+    --shadow-hard: 0 4px 12px rgba(255, 107, 157, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: var(--gradient-soft);
+    color: #5a4a5f;
+    min-height: 100vh;
+    padding: 20px;
+    line-height: 1.6;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* Декоративные элементы */
+.decoration {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.flower, .heart, .sparkle {
+    position: absolute;
+    font-size: 24px;
+    opacity: 0.3;
+    animation: float 6s ease-in-out infinite;
+}
+
+.flower-1 { top: 10%; left: 5%; animation-delay: 0s; }
+.flower-2 { top: 20%; right: 10%; animation-delay: 2s; }
+.flower-3 { bottom: 30%; left: 15%; animation-delay: 4s; }
+.heart-1 { top: 40%; right: 5%; animation-delay: 1s; }
+.heart-2 { bottom: 20%; right: 20%; animation-delay: 3s; }
+.sparkle-1 { top: 60%; left: 5%; animation-delay: 0.5s; }
+.sparkle-2 { bottom: 10%; right: 5%; animation-delay: 2.5s; }
+
+@keyframes float {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(10deg); }
+}
+
+/* Контейнер */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 25px;
+    backdrop-filter: blur(10px);
+    box-shadow: var(--shadow-medium);
+    border: 2px solid var(--pink-light);
+    position: relative;
+    z-index: 1;
+    animation: fadeIn 0.8s ease-out;
+}
+
+/* Шапка */
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding-bottom: 30px;
+    border-bottom: 3px dashed var(--pink-light);
+    position: relative;
+}
+
+.petals {
+    position: absolute;
+    top: -10px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.petal {
+    font-size: 24px;
+    opacity: 0.5;
+    animation: bounce 2s ease-in-out infinite;
+}
+
+.avatar-container {
+    position: relative;
+    margin: 0 auto 20px;
+    width: 140px;
+}
+
+.avatar-frame {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    padding: 8px;
+    background: var(--gradient-pink);
+    position: relative;
+    box-shadow: var(--shadow-hard);
+}
+
+.avatar {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid white;
+}
+
+.avatar-decoration {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+}
+
+.ribbon {
+    width: 40px;
+    height: 20px;
+    background: var(--coral);
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    border-radius: 10px 0 10px 0;
+}
+
+.title-gradient {
+    background: linear-gradient(135deg, var(--pink-primary), var(--lavender));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin: 20px 0 10px;
+    font-size: 2.8em;
+    font-weight: 700;
+}
+
+.name-highlight {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.2em;
+    color: var(--pink-dark);
+    text-shadow: 2px 2px 4px rgba(255, 107, 157, 0.2);
+}
+
+.subtitle {
+    color: var(--coral);
+    font-size: 1.1em;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.header-tags {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.tag {
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.pink-tag {
+    background: linear-gradient(135deg, var(--pink-light), white);
+    color: var(--pink-dark);
+    border: 2px solid var(--pink-secondary);
+}
+
+.coral-tag {
+    background: linear-gradient(135deg, #ffeaea, white);
+    color: var(--coral);
+    border: 2px solid var(--coral);
+}
+
+.blush-tag {
+    background: linear-gradient(135deg, #fff0f3, white);
+    color: var(--blush);
+    border: 2px solid var(--blush);
+}
+
+/* Введение */
+.intro-card {
+    background: linear-gradient(135deg, rgba(255, 107, 157, 0.1), rgba(255, 154, 198, 0.05));
+    padding: 25px;
+    border-radius: 20px;
+    margin: 30px 0;
+    border: 2px solid var(--pink-light);
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    animation: slideInLeft 0.8s ease-out;
+}
+
+.intro-icon {
+    font-size: 2.5em;
+    color: var(--pink-primary);
+    background: white;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--shadow-soft);
+}
+
+.intro-content h3 {
+    color: var(--pink-dark);
+    margin-bottom: 10px;
+    font-size: 1.4em;
+}
+
+.intro-content p {
+    color: #5a4a5f;
+    line-height: 1.6;
+}
+
+.highlight {
+    background: linear-gradient(120deg, var(--pink-light) 0%, var(--pink-light) 100%);
+    background-repeat: no-repeat;
+    background-size: 100% 0.4em;
+    background-position: 0 88%;
+    font-weight: 600;
+    color: var(--pink-dark);
+}
+
+/* Быстрая информация */
+.quick-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin: 40px 0;
+}
+
+.info-card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: var(--shadow-soft);
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-medium);
+    border-color: var(--pink-light);
+}
+
+.info-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: var(--gradient-pink);
+}
+
+.info-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    font-size: 1.5em;
+    color: white;
+}
+
+.location { background: var(--gradient-pink); }
+.calendar { background: var(--gradient-coral); }
+.target { background: linear-gradient(135deg, var(--lavender), var(--pink-secondary)); }
+.heart { background: linear-gradient(135deg, var(--coral), var(--pink-primary)); }
+
+.info-content h4 {
+    color: var(--pink-dark);
+    margin-bottom: 5px;
+    font-size: 1.1em;
+}
+
+.info-content p {
+    color: #7a6a7f;
+    font-size: 0.95em;
+}
+
+/* Статистика */
+.stats-section {
+    margin: 50px 0;
+    animation: fadeIn 1s ease-out;
+}
+
+.section-title {
+    color: var(--pink-dark);
+    font-size: 1.8em;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.section-subtitle {
+    color: #7a6a7f;
+    margin-bottom: 30px;
+    font-size: 1.1em;
+}
+
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+}
+
+.stat-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: var(--shadow-soft);
+    border: 2px solid var(--pink-light);
+    position: relative;
+    overflow: hidden;
+}
+
+.stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(255, 107, 157, 0.05), rgba(255, 154, 198, 0.05));
+}
+
+.stat-number {
+    font-size: 3em;
+    font-weight: 700;
+    color: var(--pink-primary);
+    margin-bottom: 10px;
+    font-family: 'Dancing Script', cursive;
+}
+
+.stat-label {
+    color: var(--pink-dark);
+    font-weight: 500;
+    font-size: 0.95em;
+}
+
+.stat-decoration {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    color: var(--pink-light);
+    font-size: 1.2em;
+}
+
+/* Задачи */
+.tasks-section {
+    margin: 60px 0;
+}
+
+.task-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.task-card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: var(--shadow-soft);
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+    animation: slideInUp 0.8s ease-out;
+}
+
+.task-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-medium);
+}
+
+.task-card-1 {
+    border-color: var(--pink-light);
+}
+
+.task-card-2 {
+    border-color: var(--lavender);
+}
+
+.task-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.task-icon {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, var(--pink-light), white);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5em;
+    color: var(--pink-primary);
+}
+
+.task-badge {
+    padding: 6px 15px;
+    background: var(--gradient-pink);
+    color: white;
+    border-radius: 15px;
+    font-size: 0.85em;
+    font-weight: 500;
+}
+
+.task-title {
+    color: var(--pink-dark);
+    font-size: 1.4em;
+    margin-bottom: 15px;
+}
+
+.task-description {
+    color: #5a4a5f;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.task-details {
+    display: grid;
+    gap: 15px;
+}
+
+.detail {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px;
+    background: linear-gradient(135deg, rgba(255, 107, 157, 0.05), rgba(255, 154, 198, 0.05));
+    border-radius: 12px;
+}
+
+.detail-icon {
+    width: 40px;
+    height: 40px;
+    background: white;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--pink-primary);
+    font-size: 1.2em;
+}
+
+.detail-label {
+    color: var(--pink-dark);
+    font-size: 0.85em;
+    font-weight: 500;
+}
+
+.detail-value {
+    color: #5a4a5f;
+    font-size: 1em;
+    font-weight: 600;
+}
+
+/* Чему научилась */
+.learned-section {
+    background: linear-gradient(135deg, rgba(255, 107, 157, 0.08), rgba(212, 165, 232, 0.08));
+    padding: 40px;
+    border-radius: 25px;
+    margin: 50px 0;
+    border: 2px dashed var(--pink-light);
+}
+
+.learned-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+    justify-content: center;
+}
+
+.learned-header i {
+    font-size: 2em;
+    color: var(--pink-primary);
+}
+
+.learned-header h2 {
+    color: var(--pink-dark);
+    font-size: 1.8em;
+}
+
+.learned-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+}
+
+.skill-card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: var(--shadow-soft);
+    border: 2px solid var(--pink-light);
+    transition: all 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-medium);
+    border-color: var(--pink-primary);
+}
+
+.skill-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, var(--pink-light), white);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    font-size: 1.5em;
+    color: var(--pink-primary);
+}
+
+.skill-card h4 {
+    color: var(--pink-dark);
+    margin-bottom: 10px;
+    font-size: 1.1em;
+}
+
+.skill-card p {
+    color: #5a4a5f;
+    font-size: 0.9em;
+    line-height: 1.5;
+}
+
+/* Инсайт */
+.insight-card {
+    background: linear-gradient(135deg, var(--pink-light), var(--pink-soft));
+    padding: 30px;
+    border-radius: 20px;
+    margin: 40px 0;
+    border: 2px solid var(--pink-secondary);
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+.insight-icon {
+    font-size: 2.5em;
+    color: var(--pink-dark);
+}
+
+.insight-content h3 {
+    color: var(--pink-dark);
+    margin-bottom: 10px;
+    font-size: 1.4em;
+}
+
+.insight-content p {
+    color: #5a4a5f;
+    line-height: 1.6;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.02); }
+}
+
+/* Результаты */
+.results-section {
+    margin: 50px 0;
+}
+
+.results-timeline {
+    max-width: 700px;
+    margin: 30px auto 0;
+}
+
+.timeline-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 25px;
+    padding: 20px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: var(--shadow-soft);
+    border: 2px solid var(--pink-light);
+    transition: all 0.3s ease;
+}
+
+.timeline-item:hover {
+    transform: translateX(10px);
+    box-shadow: var(--shadow-medium);
+}
+
+.timeline-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 1.2em;
+    color: white;
+}
+
+.success {
+    background: linear-gradient(135deg, var(--pink-primary), var(--coral));
+}
+
+.timeline-content h4 {
+    color: var(--pink-dark);
+    margin-bottom: 8px;
+    font-size: 
